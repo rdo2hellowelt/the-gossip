@@ -32,7 +32,7 @@
 | 📰 [Gossip Magazin](magazin/README.md) | The numbered issues: long reports from the suburb, Sir Henry at 6:45, the record archive, the street. | 0 |
 | 📻 [Radio Show](radio/README.md) | Sunday 22:15, "Im Wohnzimmer": Emmy and her guests, one episode per file. | 0 |
 | 🎸 [Bands](bands/README.md) | Portraits of the acts and their releases. | 0 |
-| 🎛️ [Hans Müller](hans-mueller/README.md) | The neighbour from Room 21 writes for himself: notes, liner notes, and once a year an operation. | 0 |
+| 🎛️ [Hans Müller](hans-mueller/README.md) | The neighbour from Room 21 keeps the Nerd Box (see [The AI Buzzword Audit](https://github.com/rdo2hellowelt/ai-buzzword-audit)) and once a year writes an operation. | 0 |
 
 ## 📡 Series · Reihen
 
