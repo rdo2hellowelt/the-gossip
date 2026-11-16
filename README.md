@@ -51,8 +51,9 @@
 
 ## ⚖️ Fine print · Kleingedrucktes
 
-Every article here first appeared on Medium; the link is at the top of each one. Texts: [CC BY 4.0](LICENSE.md).
-Jeder Artikel erschien zuerst auf Medium, der Link steht jeweils oben. Texte: CC BY 4.0.
+We don't post. We won't declare.
+
+Texts: [CC BY 4.0](LICENSE.md).
 
 ## 🍎🍐 Also from K'Town · Auch aus K'Town
 
