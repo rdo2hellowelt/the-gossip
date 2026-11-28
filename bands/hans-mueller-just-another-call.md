@@ -22,5 +22,4 @@ Mit dem Remaster von **„Just Another Call“** schließt Hans Müller den Krei
 ### 📋 Geplante Inhalte & Story-Punkte:
 - **Kanzel-Logbuch:** Analoge Modular-Hardware, Blick auf das 50m-Sportbecken.
 - **Gast-Vocals:** Emmy from the Council über 10m-Turm-Echos.
-- **Katalog-ID:** `GKT-C01-01`
 - **Release-Tag:** Woche 1 · Sonntag (Heute, 04.10.2026)

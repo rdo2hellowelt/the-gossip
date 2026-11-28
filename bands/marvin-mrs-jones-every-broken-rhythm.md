@@ -3,7 +3,7 @@ title: "The Gossip Syndicate: Marvin & Mrs. Jones — „Every Broken Rhythm“ 
 date: "2026-10-05"
 rubrik: "bands"
 medium: ""
-lead: "Montags-Release · 05."
+lead: "Wenn der Herbstregen auf den K'Town Asphalt schlägt und das Bernsteinlicht im Kellerstudio angeht, beginnt die Zeit für The Gossip Syndicate."
 author: "emmy"
 ---
 
@@ -25,8 +25,6 @@ Aufgenommen wurde der Track direkt über eine alte **Tascam 388 8-Spur Bandmasch
 
 > „Wir lassen die Nadeln bewusst bei +3 VU in die Sättigung laufen. Echter Soul braucht das leise Rauschen des Tonbands und ungeschliffene Drums ohne digitale Begradigung.“
 > — *Marvin & Mrs. Jones*
-
-<video src="/media/web/the-gossip-syndicate/soul-lavalampe-loop-gold.mp4" controls playsinline loop style="max-width:100%;border-radius:8px;"></video>
 
 ---
 
@@ -52,18 +50,16 @@ Aufgenommen wurde der Track direkt über eine alte **Tascam 388 8-Spur Bandmasch
 ### Besetzung & Kollektiv-Credits
 
 - **Track:** Every Broken Rhythm (Soul Syndicate Teil 02)
-- **ISRC:** QZ-GKT-26-00092 &bull; **Katalog-Nr.:** GKT-C02-02
 - **Fender Rhodes & Bass:** Marvin (1973 Suitcase, Precision Bass)
 - **Lead-Vocals & Horn-Arrangements:** Mrs. Jones
 - **Drums & Tape-Loop:** The K'Town Soul Syndicate
 - **Aufnahmegerät:** Tascam 388 Studio 8 Reel-to-Reel (Ampex 456 Tape)
-- **Mastering & Ingest:** Bit-exakter 44.1 kHz / 16-Bit PCM Master (`catalog/masters/GKT-REL-marvin-and-mrs-jones-every-broken-rhythm.wav`)
+- **Mastering & Ingest:** Bit-exakter 44.1 kHz / 16-Bit PCM Master
 - **Imprint & Label:** The Gossip of K'Town / Klangmeister Records (2026)
 
 ---
 
 ### Jetzt anhören & Dossier aufrufen
 
-Der Track steht ab sofort im [Interaktiven Band-Dossier](http://127.0.0.1:8000/media-library) und auf allen Streaming-DSPs bereit:
+Der Track steht ab sofort auf allen Streaming-DSPs bereit.
 
-[Zum Gossip Syndicate Web-Dossier](http://127.0.0.1:3000/artists/the-gossip-syndicate.html)

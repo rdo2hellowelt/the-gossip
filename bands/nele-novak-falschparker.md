@@ -40,12 +40,9 @@ In „Falschparker“ verdichten sich rollende 121-BPM-Sub-Bässe, subtiles Tonb
 - **Vocals & Spoken Word:** Nele
 - **Beats, Synthesizer & Tape Arrangements:** Novak
 - **Mastering & Tape Transfer:** Spätschicht Baggersee Hub / *The Gossip of K'Town*
-- **Artwork & Typografie:** *Suzi Designs* (2990×2990 px Master Key Frame)
-- **Katalog-ID:** `GKT-C33-02` (ISRC: `QZ-GKT-26-00082`)
 
 ---
 
 ### 💿 Release-Fahrplan & Support
 * **Release-Datum:** Mittwoch, 07. Oktober 2026 (Woche 1 · Mi)
-* **Kollektiv-Webseite & Dossier:** [Nele & Novak Artist Dossier](http://localhost:3000/artists/nele-novak.html)
 * **Bandcamp Vinyl & Cassette:** Unterstützt unabhängige Musik auf [Bandcamp](https://bandcamp.com)

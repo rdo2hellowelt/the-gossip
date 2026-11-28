@@ -3,7 +3,7 @@ title: "Schlüsselkinder: „Schlüssel am Hals“ — Agro Vorstadt-Boom-Bap au
 date: "2026-11-28"
 rubrik: "bands"
 medium: ""
-lead: "Band-Dossier & Release-Spezifikation · Katalog-Nr."
+lead: "Zwei Mädels aus der 24b, Milla und Zoe, beide fünfzehn. Die eine fährt ein zerkratztes Skateboard, die andere hat immer eine Sprühdose im Hoodie."
 author: "emmy"
 ---
 
@@ -11,7 +11,7 @@ author: "emmy"
 
 [Home](../README.md) · [Gossip Magazin](../magazin/README.md) · [Radio Show](../radio/README.md) · [Bands](README.md) · [Hans Müller](../hans-mueller/README.md)
 
-**Band-Dossier & Release-Spezifikation · Katalog-Nr. GKT-SGL-087 · 92 BPM**
+**Band-Dossier · 92 BPM**
 
 ---
 

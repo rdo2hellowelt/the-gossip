@@ -18,7 +18,6 @@ Eine 1974er Martin D-28 Westerngitarre, ein altes Neumann U87 Mikrofon und der G
 ---
 
 ### 📋 Geplante Inhalte & Story-Punkte:
-- **Artwork:** Red Room Fine-Art Aquarell (Suzi Designs Master Archive)
+- **Artwork:** Red Room Fine-Art Aquarell
 - **Instrumente:** Martin D-28, Fingerpicking, Raumhall.
-- **Katalog-ID:** `GKT-REL-kaffeesatz`
 - **Release-Tag:** Woche 2 · Montag (12.10.2026)

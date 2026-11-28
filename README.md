@@ -16,13 +16,18 @@
 **The magazine of K'Town. German suburb. American radio.**
 *Das Magazin aus K'Town. Deutsche Vorstadt. Amerikanisches Radio.*
 
-[Home](README.md) · [Gossip Magazin](magazin/README.md) · [Radio Show](radio/README.md) · [Bands](bands/README.md) · [Hans Müller](hans-mueller/README.md)
+*„Es müsste immer Musik da sein.“* — Absolute Giganten, 1999
+*There should always be music.*
+
+*A song every day. · Jeden Tag ein Lied.*
+
+[Home](README.md) · [Gossip Magazin](magazin/README.md) · [The Sunday Gossip](radio/README.md) · [Sir Henry's Chronicles](chronicles/README.md) · [The Weekly Gossip](weekly/README.md) · [Bands](bands/README.md) · [Hans Müller](hans-mueller/README.md)
 
 </div>
 
 > ## 🗞️ Latest · Neueste Ausgabe
 > ### [🧱 Doppelhaushälfte (DDH): „Dünne Wände“ — 90s Boom-Bap & Vorstadt-Groove](bands/doppelhaushaelfte-duenne-waende.md)
-> The Gossip of K'Town · Release GKT-REL-duenne-waende · KLangmeister Rec.
+> Zwei Zähler im Keller, zwei Klingeln am Tor: 92 BPM Boom-Bap, MPC60 Grooves und gechoppte Soul-Bläser direkt aus der Doppelhaushälfte.
 >
 > *Bands*
 
@@ -32,9 +37,11 @@
 
 | Section | What | Articles |
 | :-- | :-- | --: |
-| 📰 [Gossip Magazin](magazin/README.md) | The numbered issues: long reports from the suburb, Sir Henry at 6:45, the record archive, the street. | 0 |
-| 📻 [Radio Show](radio/README.md) | Sunday 22:15, "Im Wohnzimmer": Emmy and her guests, one episode per file. | 0 |
-| 🎸 [Bands](bands/README.md) | Portraits of the acts and their releases. | 7 |
+| 📰 [Gossip Magazin](magazin/README.md) | The issues: long reports from the suburb, Sir Henry at 6:45, the record archive, the street. | 5 |
+| 📻 [The Sunday Gossip](radio/README.md) | Sunday 10:15 pm, live from the living room: Emmy and her guests, one episode per file. | 5 |
+| 🐾 [Sir Henry's Chronicles](chronicles/README.md) | The running story, one episode after the other. Until 30 November they ran as the Pug Chronicles. | 31 |
+| 🗞️ [The Weekly Gossip](weekly/README.md) | Sunday afternoon, live from the suburbs: the week in review. | 2 |
+| 🎸 [Bands](bands/README.md) | Portraits of the acts and their releases. | 8 |
 | 🎛️ [Hans Müller](hans-mueller/README.md) | The neighbour from Room 21 keeps the Nerd Box (see [The AI Buzzword Audit](https://github.com/rdo2hellowelt/ai-buzzword-audit)) and once a year writes an operation. | 0 |
 
 ## 📡 Series · Reihen

@@ -3,7 +3,7 @@ title: "Peter Wolf feat. Emmy from the Council: „Dünn wie Karton (Unplugged S
 date: "2026-10-17"
 rubrik: "bands"
 medium: ""
-lead: "Release-Dossier & Walz-Chronik · Katalog-Nr."
+lead: "Peter Wolf nimmt die Vorstadt-Zynismen von Doppelhaushälfte und verwandelt sie in ein intimes, raues Akustik-Chanson."
 author: "emmy"
 ---
 
@@ -11,7 +11,7 @@ author: "emmy"
 
 [Home](../README.md) · [Gossip Magazin](../magazin/README.md) · [Radio Show](../radio/README.md) · [Bands](README.md) · [Hans Müller](../hans-mueller/README.md)
 
-**Release-Dossier & Walz-Chronik · Katalog-Nr. GKT-SGL-086 · ISRC GKT-2026-086**
+**Release-Dossier & Walz-Chronik**
 
 ---
 
@@ -28,7 +28,7 @@ Peter Wolf nimmt die Vorstadt-Zynismen von *Doppelhaushälfte („Dünne Wände�
 
 ## 2. Auf der Walz: Passat, Regentropfen & die Blitzerfalle um 00:05 Uhr
 
-Mit *„Der Kaffeesatz von gestern“* (ISRC `QZ-GKT-26-00086`) und *„Dünn wie Karton“* im Gepäck brechen Peter Wolf und CQO Sir Henry zur musikalischen Wandergesellen-Walz auf:
+Mit *„Der Kaffeesatz von gestern“* und *„Dünn wie Karton“* im Gepäck brechen Peter Wolf und CQO Sir Henry zur musikalischen Wandergesellen-Walz auf:
 
 1. **Der Aufbruch (06:45 Uhr):** Weißer 80er VW Passat Variant im Herbstnebel, schwarzer Kaffee aus der Thermoskanne.
 2. **Die Landstraße (16:20 Uhr):** Nach dem weißen-Tauben-Zwischenfall an der Aral-Tankstelle stehen Peter und Sir Henry mit Gitarrenkoffer und Daumen raus im Pfälzer Landregen.
