@@ -26,10 +26,10 @@
 </div>
 
 > ## 🗞️ Latest · Neueste Ausgabe
-> ### [🧱 Doppelhaushälfte (DDH): „Dünne Wände“ — 90s Boom-Bap & Vorstadt-Groove](bands/doppelhaushaelfte-duenne-waende.md)
-> Zwei Zähler im Keller, zwei Klingeln am Tor: 92 BPM Boom-Bap, MPC60 Grooves und gechoppte Soul-Bläser direkt aus der Doppelhaushälfte.
+> ### [The Blue Hour · Die blaue Stunde](magazin/the-blue-hour.md)
+> A basement, a little before six. Hannah Müller plays from the back, as she always has.
 >
-> *Bands*
+> *Gossip Magazin*
 
 ---
 
@@ -37,7 +37,7 @@
 
 | Section | What | Articles |
 | :-- | :-- | --: |
-| 📰 [Gossip Magazin](magazin/README.md) | The issues: long reports from the suburb, Sir Henry at 6:45, the record archive, the street. | 5 |
+| 📰 [Gossip Magazin](magazin/README.md) | The issues: long reports from the suburb, Sir Henry at 6:45, the record archive, the street. | 6 |
 | 📻 [The Sunday Gossip](radio/README.md) | Sunday 10:15 pm, live from the living room: Emmy and her guests, one episode per file. | 5 |
 | 🐾 [Sir Henry's Chronicles](chronicles/README.md) | The running story, one episode after the other. Until 30 November they ran as the Pug Chronicles. | 31 |
 | 🗞️ [The Weekly Gossip](weekly/README.md) | Sunday afternoon, live from the suburbs: the week in review. | 2 |

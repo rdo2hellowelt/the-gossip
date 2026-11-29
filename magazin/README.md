@@ -7,6 +7,7 @@
 
 | Article | |
 | :-- | :-- |
+| **[The Blue Hour · Die blaue Stunde](the-blue-hour.md)** | A basement, a little before six. Hannah Müller plays from the back, as she always has. |
 | **[Die Mops-Chroniken: Zeugen gesucht](ausgabe-04-zeugen-gesucht.md)** | From a park bench at the quarry lake to a dent in Herr Meier's hedge: a reconstruction from witness statements, none of which were made. |
 | **[Die Kasseler Agenda 1992 & die Blutlinie von Sir Henry](ausgabe-05-die-kasseler-agenda-1992.md)** | July 1992, a full moon, a Roland TR-909 and a Ford Transit: how Bruno, Sir Henry's great-great-great-grandfather, made a copper giant dance at 135 BPM. |
 | **[Die Spätlese](ausgabe-01-die-spaetlese.md)** | Sunday night, the tape is running: four acts of the label swap songs and play them as if they had always been their own. |
