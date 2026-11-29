@@ -48,14 +48,11 @@
 
 ## 🌐 On the website · Auf der Website
 
-The repo holds the texts; the website shows the street, the houses and every section.
-*Das Repo hält die Texte, die Website zeigt die Straße, die Häuser und alle Rubriken.*
-
 | Section | |
 | :-- | :-- |
-| [The street · Die Straße](https://rdo2hellowelt.github.io/the-gossip/) | The front page: the houses, the newest on top |
+| [The street · Die Straße](https://rdo2hellowelt.github.io/the-gossip/) | The street and its houses |
 | [Emmy's 6:45](https://rdo2hellowelt.github.io/the-gossip/emmys-645.html) | Emmy's radio, every morning at 6:45 |
-| [On the Soundtrack](https://rdo2hellowelt.github.io/the-gossip/soundtrack.html) | Every song story in one list, the newest on top |
+| [On the Soundtrack](https://rdo2hellowelt.github.io/the-gossip/soundtrack.html) | The true story behind the song |
 | [Sir Henry's Chronicles](https://rdo2hellowelt.github.io/the-gossip/chronicles.html) | Every chronicle with its own link |
 | [Advent · Sonderzug](https://rdo2hellowelt.github.io/the-gossip/advent.html) | 24 doors, one every morning |
 | [Room 21 · Hans Müller](https://rdo2hellowelt.github.io/the-gossip/room21.html) | Hans's school room |
@@ -66,7 +63,7 @@ The repo holds the texts; the website shows the street, the houses and every sec
 
 | Series | What |
 | :-- | :-- |
-| [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/) | Emmy's 6:45 and the long reads: the true story behind the song, then a moment from K'Town. Every story in one list, the newest on top, A–Z ([repo](https://github.com/rdo2hellowelt/on-the-soundtrack)) |
+| [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/) | The true story behind the song, then a moment from K'Town ([repo](https://github.com/rdo2hellowelt/on-the-soundtrack)) |
 | [The AI Buzzword Audit](https://github.com/rdo2hellowelt/ai-buzzword-audit) | one buzzword a day, one audit a month, from Room 21 |
 
 ## 👥 Who · Wer
