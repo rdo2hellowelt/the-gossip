@@ -21,6 +21,8 @@
 
 *A song every day. · Jeden Tag ein Lied.*
 
+**[🌐 Read it as a website · Als Website lesen](https://rdo2hellowelt.github.io/the-gossip/)**
+
 [Home](README.md) · [Gossip Magazin](magazin/README.md) · [The Sunday Gossip](radio/README.md) · [Sir Henry's Chronicles](chronicles/README.md) · [The Weekly Gossip](weekly/README.md) · [Bands](bands/README.md) · [Hans Müller](hans-mueller/README.md)
 
 </div>
@@ -44,16 +46,32 @@
 | 🎸 [Bands](bands/README.md) | Portraits of the acts and their releases. | 8 |
 | 🎛️ [Hans Müller](hans-mueller/README.md) | The neighbour from Room 21 keeps the Nerd Box (see [The AI Buzzword Audit](https://github.com/rdo2hellowelt/ai-buzzword-audit)) and once a year writes an operation. | 0 |
 
+## 🌐 On the website · Auf der Website
+
+The repo holds the texts; the website shows the street, the houses and every section.
+*Das Repo hält die Texte, die Website zeigt die Straße, die Häuser und alle Rubriken.*
+
+| Section | |
+| :-- | :-- |
+| [The street · Die Straße](https://rdo2hellowelt.github.io/the-gossip/) | The front page: the houses, the newest on top |
+| [Emmy's 6:45](https://rdo2hellowelt.github.io/the-gossip/emmys-645.html) | Emmy's radio, every morning at 6:45 |
+| [On the Soundtrack](https://rdo2hellowelt.github.io/the-gossip/soundtrack.html) | Every song story in one list, the newest on top |
+| [Sir Henry's Chronicles](https://rdo2hellowelt.github.io/the-gossip/chronicles.html) | Every chronicle with its own link |
+| [Advent · Sonderzug](https://rdo2hellowelt.github.io/the-gossip/advent.html) | 24 doors, one every morning |
+| [Room 21 · Hans Müller](https://rdo2hellowelt.github.io/the-gossip/room21.html) | Hans's school room |
+| [Kiosk · The issues](https://rdo2hellowelt.github.io/the-gossip/kiosk.html) | The magazine issues |
+| [Search · Suche](https://rdo2hellowelt.github.io/the-gossip/search.html) | Find a song, a name, a word |
+
 ## 📡 Series · Reihen
 
 | Series | What |
 | :-- | :-- |
-| [On the Soundtrack](https://github.com/rdo2hellowelt/on-the-soundtrack) | Emmy's Morning Show at 6:45: the true story behind the song, then a moment from K'Town |
+| [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/) | Emmy's 6:45 and the long reads: the true story behind the song, then a moment from K'Town. Every story in one list, the newest on top, A–Z ([repo](https://github.com/rdo2hellowelt/on-the-soundtrack)) |
 | [The AI Buzzword Audit](https://github.com/rdo2hellowelt/ai-buzzword-audit) | one buzzword a day, one audit a month, from Room 21 |
 
 ## 👥 Who · Wer
 
-- **Emmy** writes the magazine, presents the radio show and the morning show. British, dry, the voice of the house.
+- **Emmy** is editor-in-chief: she writes the magazine, presents The Sunday Gossip and Emmy's 6:45. British, dry, the voice of the house.
 - **Hans Müller** lives next door, Room 21, sunglasses and argyle vest. He writes his own column.
 - **Sir Henry** is in every story. He never says a word.
 
