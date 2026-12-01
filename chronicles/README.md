@@ -2,8 +2,8 @@
 
 [Home](../README.md) · [Gossip Magazin](../magazin/README.md) · [The Sunday Gossip](../radio/README.md) · [Sir Henry's Chronicles](README.md) · [The Weekly Gossip](../weekly/README.md) · [Bands](../bands/README.md) · [Hans Müller](../hans-mueller/README.md)
 
-**EN:** The running story, one episode after the other. Until 30 November they ran as the Pug Chronicles.
-**DE:** Die laufende Geschichte, Folge an Folge. Bis 30.11. hießen sie Mops-Chroniken.
+**EN:** The running story, one episode after the other. Until 30 November they ran as the Pug Chronicles. Every episode with video: https://rdo2hellowelt.github.io/sir-henrys-chronicles/
+**DE:** Die laufende Geschichte, Folge an Folge. Bis 30.11. hießen sie Mops-Chroniken. Alle Folgen mit Video: https://rdo2hellowelt.github.io/sir-henrys-chronicles/
 
 | Article | |
 | :-- | :-- |
