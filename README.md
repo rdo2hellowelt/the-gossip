@@ -65,20 +65,10 @@
 ## 📡 Series · Reihen
 
 - [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/) · the true story behind the song, Emmy's 6:45 · *die wahre Geschichte hinter dem Lied*
-- [Sir Henry's Chronicles](https://rdo2hellowelt.github.io/sir-henrys-chronicles/) · the running story, every day at 16:20 · *die laufende Geschichte, täglich um 16:20*
+- [Sir Henry's Chronicles](https://rdo2hellowelt.github.io/sir-henrys-chronicles/) · the running story, Monday to Saturday at 16:20 · *die laufende Geschichte, Montag bis Samstag um 16:20*
 - [The AI Buzzword Audit](https://github.com/rdo2hellowelt/ai-buzzword-audit) · one buzzword a day, one audit a month, from Room 21 · *aus Zimmer 21*
 
 Listen: [The Gossip of K'Town on Spotify](https://open.spotify.com/artist/6e9DDJFlRR4nzI939aq4Dg) · [TikTok](https://www.tiktok.com/@thegossipofktown)
-
-## ⚙️ How it works · So funktioniert's
-
-1. **Write.** Every piece starts in the newsroom as text, picture and sometimes a video, English first, German after it.
-2. **Collect.** Once a day a run picks up new pieces from the series and new episodes from Sir Henry's Chronicles.
-3. **Wait for Medium.** Long reads go up on Medium first. They show up here only once they are live there.
-4. **Gate.** Before every push, a check blocks addresses, phone numbers, emails and private names.
-5. **Build.** One script builds this page and the website from the same files, then pushes.
-
-*DE:* Jedes Stück entsteht in der Redaktion als Text, Bild und manchmal Video. Einmal am Tag sammelt ein Lauf neue Stücke und neue Chronicles-Folgen ein. Lange Texte erscheinen erst auf Medium, hier erst danach. Vor jedem Push sperrt eine Prüfung Adressen, Telefonnummern, Mails und private Namen. Ein Skript baut diese Seite und die Website aus denselben Dateien.
 
 ## 👥 Who · Wer
 
