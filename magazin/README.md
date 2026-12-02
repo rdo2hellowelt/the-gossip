@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Gossip Magazin](README.md) · [The Sunday Gossip](../radio/README.md) · [Sir Henry's Chronicles](../chronicles/README.md) · [The Weekly Gossip](../weekly/README.md) · [Bands](../bands/README.md) · [Hans Müller](../hans-mueller/README.md)
 
-**EN:** The issues: long reports from the suburb, Sir Henry at 6:45, the record archive, the street.
+**EN:** The issues: long reports from the suburb, the record archive, the street. On the website at the Kiosk.
 **DE:** Die Ausgaben: lange Reportagen aus der Vorstadt.
 
 | Article | |

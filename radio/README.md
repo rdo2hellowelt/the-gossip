@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Gossip Magazin](../magazin/README.md) · [The Sunday Gossip](README.md) · [Sir Henry's Chronicles](../chronicles/README.md) · [The Weekly Gossip](../weekly/README.md) · [Bands](../bands/README.md) · [Hans Müller](../hans-mueller/README.md)
 
-**EN:** Sunday 10:15 pm, live from the living room: Emmy and her guests, one episode per file.
+**EN:** Live from the living room, Sundays at 10:15 pm: Emmy and her guests, one episode per file.
 **DE:** Sonntag 22:15, „Im Wohnzimmer“: Emmy und ihre Gäste, eine Folge pro Datei.
 
 | Article | |
