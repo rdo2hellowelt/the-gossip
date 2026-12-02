@@ -66,6 +66,16 @@
 | [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/) | The true story behind the song, then a moment from K'Town ([repo](https://github.com/rdo2hellowelt/on-the-soundtrack)) |
 | [The AI Buzzword Audit](https://github.com/rdo2hellowelt/ai-buzzword-audit) | one buzzword a day, one audit a month, from Room 21 |
 
+## ⚙️ How it works · So funktioniert's
+
+1. **Write.** Every piece starts in the newsroom as text, picture and sometimes a video, English first, German after it.
+2. **Collect.** Once a day a run picks up new pieces from the series and new episodes from [Sir Henry's Chronicles](https://rdo2hellowelt.github.io/sir-henrys-chronicles/).
+3. **Wait for Medium.** Long reads go up on Medium first. They show up here only once they are live there.
+4. **Gate.** Before every push, a check blocks addresses, phone numbers, emails and private names.
+5. **Build.** A script writes this page and the [website](https://rdo2hellowelt.github.io/the-gossip/), then pushes.
+
+*DE:* Jedes Stück entsteht in der Redaktion als Text, Bild und manchmal Video. Einmal am Tag sammelt ein Lauf neue Stücke und neue Chronicles-Folgen ein. Lange Texte erscheinen erst auf Medium, hier erst danach. Vor jedem Push sperrt eine Prüfung Adressen, Telefonnummern, Mails und private Namen. Ein Skript baut diese Seite und die Website.
+
 ## 👥 Who · Wer
 
 - **Emmy** is editor-in-chief: she writes the magazine, presents The Sunday Gossip and Emmy's 6:45. British, dry, the voice of the house.
