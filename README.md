@@ -54,6 +54,7 @@
 | [Weekly](https://rdo2hellowelt.github.io/the-gossip/weekly.html) | The Weekly Gossip: every Sunday at 16:20 · Jeden Sonntag um 16:20 |
 | [Monthly](https://rdo2hellowelt.github.io/the-gossip/kiosk.html) | The Gossip: the monthly magazine & special issues · Das monatliche Magazin |
 | [Sunday Gossip](https://rdo2hellowelt.github.io/the-gossip/haus-wohnzimmer.html) | Live from the living room, Sundays at 10:15 pm · Im Wohnzimmer, sonntags 22:15 |
+| [Acts](https://rdo2hellowelt.github.io/the-gossip/acts.html) | Public acts and latest releases · Öffentliche Acts & letzte Veröffentlichungen |
 | [Chronicles](https://rdo2hellowelt.github.io/sir-henrys-chronicles/) | Sir Henry's Chronicles, episode after episode · Die Chroniken des Sir Henry, Folge an Folge |
 | [Advent](https://rdo2hellowelt.github.io/on-the-soundtrack/advent.html) | Sonderzug: 24 doors, one every morning · 24 Türchen, jeden Morgen eins |
 | [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/) | The true story behind the song, Emmy's 6:45 · Die wahre Geschichte hinter dem Lied |
