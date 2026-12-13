@@ -52,12 +52,11 @@
 | :-- | :-- |
 | [The street · Die Straße](https://rdo2hellowelt.github.io/the-gossip/) | The street and its houses · Die Straße und ihre Häuser |
 | [Kiosk](https://rdo2hellowelt.github.io/the-gossip/kiosk.html) | The magazine, the Weekly and the Monthly, stacked by the door · Die Ausgaben am Kiosk |
-| [Emmy's 6:45](https://rdo2hellowelt.github.io/the-gossip/emmys-645.html) | The Record Is Round. The true story behind the song, every morning at 6:45 · Jeden Morgen um 6:45 |
 | [Sunday Gossip](https://rdo2hellowelt.github.io/the-gossip/haus-wohnzimmer.html) | Live from the living room, Sundays at 10:15 pm · Im Wohnzimmer, sonntags 22:15 |
-| [Chronicles](https://rdo2hellowelt.github.io/the-gossip/chronicles.html) | Sir Henry's Chronicles, episode after episode · Die Chroniken des Sir Henry, Folge an Folge |
-| [Advent](https://rdo2hellowelt.github.io/the-gossip/advent.html) | Sonderzug: 24 doors, one every morning · 24 Türchen, jeden Morgen eins |
-| [On the Soundtrack](https://rdo2hellowelt.github.io/the-gossip/soundtrack.html) | The true story behind the song · Die wahre Geschichte hinter dem Lied |
-| [Room 21](https://rdo2hellowelt.github.io/the-gossip/room21.html) | Hans Müller's school room · Das Schulzimmer von Hans Müller |
+| [Chronicles](https://rdo2hellowelt.github.io/sir-henrys-chronicles/) | Sir Henry's Chronicles, episode after episode · Die Chroniken des Sir Henry, Folge an Folge |
+| [Advent](https://rdo2hellowelt.github.io/on-the-soundtrack/advent.html) | Sonderzug: 24 doors, one every morning · 24 Türchen, jeden Morgen eins |
+| [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/) | The true story behind the song, Emmy's 6:45 · Die wahre Geschichte hinter dem Lied |
+| [Room 21](https://rdo2hellowelt.github.io/ai-buzzword-audit/) | Hans Müller's school room · Das Schulzimmer von Hans Müller |
 | [Bands](https://rdo2hellowelt.github.io/the-gossip/bands.html) | Portraits of the acts and their releases · Porträts der Acts |
 | [Who's who](https://rdo2hellowelt.github.io/the-gossip/nachbarn.html) | The neighbours, one doorbell each · Die Nachbarn, eine Klingel pro Name |
 | [Search](https://rdo2hellowelt.github.io/the-gossip/search.html) | Find a song, a name, a word · Ein Lied, einen Namen, ein Wort finden |
