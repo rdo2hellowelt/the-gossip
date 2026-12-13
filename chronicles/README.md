@@ -7,6 +7,11 @@
 
 | Article | |
 | :-- | :-- |
+| **[Hornberg, 1564: they fired every cannon at a dust cloud and …](2026-12-12-chronicles-45.md)** | Hornberg, 1564: they fired every cannon at a dust cloud and had nothing left when the duke arrived. |
+| **[Haslach: half-timbered houses so close to the track you could …](2026-12-11-chronicles-44.md)** | Haslach: half-timbered houses so close to the track you could hand out flyers from the upper deck. |
+| **[In 1873 Robert Gerwig looked at a wall of granite and built a …](2026-12-10-chronicles-43.md)** | In 1873 Robert Gerwig looked at a wall of granite and built a railway anyway. |
+| **[At Appenweier the tracks split: left to Strasbourg](2026-12-09-chronicles-42.md)** | At Appenweier the tracks split: left to Strasbourg, right into the Black Forest. |
+| **[Seat 43 was empty for seven days](2026-12-08-chronicles-41.md)** | Seat 43 was empty for seven days. |
 | **[An old leather book without a cover lies open on the seat …](2026-12-07-chronicles-40.md)** | An old leather book without a cover lies open on the seat across from Henry, a ribbon bookmark on page one. |
 | **[Back on seat 42 there's a paper bag](2026-12-05-chronicles-39.md)** | Back on seat 42 there's a paper bag. |
 | **[Baden-Baden. Three ladies in fur coats on the platform](2026-12-04-chronicles-38.md)** | Baden-Baden. Three ladies in fur coats on the platform, one with a tiny dog in her handbag. |
