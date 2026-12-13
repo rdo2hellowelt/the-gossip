@@ -7,6 +7,8 @@
 
 | Article | |
 | :-- | :-- |
+| **[St Nicholas night on the train](sunday-gossip-12.md)** | St Nicholas night on the train. |
+| **[Sunday, 10:15 pm, platform one](sunday-gossip-11.md)** | Sunday, 10:15 pm, platform one. |
 | **[The Passenger List](im-wohnzimmer-10.md)** | 10:15 pm. Emmy has a passenger list for a train that doesn't exist yet. |
 | **[The Timetable](im-wohnzimmer-09.md)** | 10:15 pm. Someone slipped a timetable under Emmy's door. |
 | **[Hope Is a Four-Letter Word](im-wohnzimmer-08.md)** | One word a day, four letters each: a wing, a tape, a note, a tone, a gap in a record shelf. And on Sunday, hope. |

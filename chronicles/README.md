@@ -7,6 +7,15 @@
 
 | Article | |
 | :-- | :-- |
+| **[An old leather book without a cover lies open on the seat …](2026-12-07-chronicles-40.md)** | An old leather book without a cover lies open on the seat across from Henry, a ribbon bookmark on page one. |
+| **[Back on seat 42 there's a paper bag](2026-12-05-chronicles-39.md)** | Back on seat 42 there's a paper bag. |
+| **[Baden-Baden. Three ladies in fur coats on the platform](2026-12-04-chronicles-38.md)** | Baden-Baden. Three ladies in fur coats on the platform, one with a tiny dog in her handbag. |
+| **[Day two. The girls tried the remote again](2026-12-03-chronicles-37.md)** | Day two. The girls tried the remote again, this time on the four men from 24b. |
+| **[Two girls got on with keys on shoelaces around their necks](2026-12-02-chronicles-36.md)** | Two girls got on with keys on shoelaces around their necks. |
+| **[Day one on the train: before we even leave the platform](2026-12-01-chronicles-35.md)** | Day one on the train: before we even leave the platform, we drive out the track ghosts. |
+| **[First night on the train](2026-11-30-platz-43.md)** | First night on the train. |
+| **[A timetable. A mixtape](2026-11-29-abfahrt-rueckblick.md)** | A timetable. A mixtape. |
+| **[Sunday, sunrise, first frost](2026-11-29-ankunft-karlsruhe.md)** | Sunday, sunrise, first frost. |
 | **[Karlsruhe harbour, 11:15 pm](2026-11-27-hafen-karlsruhe.md)** | Karlsruhe harbour, 11:15 pm. |
 | **[Henry signed on](2026-11-26-an-deck.md)** | Henry signed on. |
 | **[Henry has been sitting at the lock in Miltenberg since dawn](2026-11-25-schleuse-iv.md)** | Henry has been sitting at the lock in Miltenberg since dawn, watching the barges head down the Main. |
@@ -36,5 +45,6 @@
 | **[3:30 am, the petrol station on the B469](2026-11-04-tankstelle-b469.md)** | 3:30 am, the petrol station on the B469. |
 | **[Someone left a cassette in the bus shelter](2026-11-03-casting-kassette.md)** | Someone left a cassette in the bus shelter. |
 | **[Who Saw the Bat?](2026-11-02-fledermaus-zeugen.md)** | Three people swear they saw a pug fly over K'Town on Saturday night. |
+| **[ON THE SOUNDTRACK #1 — DER SARG AUF DER BÜHNE 1956 nimmt …](2026-11-02-on-the-soundtrack-01.md)** | ON THE SOUNDTRACK #1 — DER SARG AUF DER BÜHNE 1956 nimmt Screamin' Jay Hawkins eine Ballade auf. |
 | **[Halloween: the midnight session](2026-10-31-halloween.md)** | Sir Henry is still on the road, and tonight the trail runs through the lanes of K'Town. |
 | **[Witnesses wanted](2026-10-31-vampir-mops.md)** | Halloween, just before midnight. In the nave, the branch is empty. |

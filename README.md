@@ -28,10 +28,10 @@
 </div>
 
 > ## 🗞️ Latest · Neueste Ausgabe
-> ### [The Blue Hour · Die blaue Stunde](magazin/the-blue-hour.md)
-> A basement, a little before six. Hannah Müller plays from the back, as she always has.
+> ### [An old leather book without a cover lies open on the seat …](chronicles/2026-12-07-chronicles-40.md)
+> An old leather book without a cover lies open on the seat across from Henry, a ribbon bookmark on page one.
 >
-> *Gossip Magazin*
+> *Sir Henry's Chronicles*
 
 ---
 
@@ -40,9 +40,9 @@
 | Section | What | Articles |
 | :-- | :-- | --: |
 | 📰 [Gossip Magazin](magazin/README.md) | The issues: long reports from the suburb, the record archive, the street. On the website at the Kiosk. | 6 |
-| 📻 [The Sunday Gossip](radio/README.md) | Live from the living room, Sundays at 10:15 pm: Emmy and her guests, one episode per file. | 5 |
-| 🐾 [Sir Henry's Chronicles](chronicles/README.md) | The running story, one episode after the other. Until 30 November they ran as the Pug Chronicles. Every episode with video: https://rdo2hellowelt.github.io/sir-henrys-chronicles/ | 31 |
-| 🗞️ [The Weekly Gossip](weekly/README.md) | Sunday afternoon, live from the suburbs: the week in review. | 2 |
+| 📻 [The Sunday Gossip](radio/README.md) | Live from the living room, Sundays at 10:15 pm: Emmy and her guests, one episode per file. | 7 |
+| 🐾 [Sir Henry's Chronicles](chronicles/README.md) | The running story, one episode after the other. Until 30 November they ran as the Pug Chronicles. Every episode with video: https://rdo2hellowelt.github.io/sir-henrys-chronicles/ | 41 |
+| 🗞️ [The Weekly Gossip](weekly/README.md) | Sunday afternoon, live from the suburbs: the week in review. | 3 |
 | 🎸 [Bands](bands/README.md) | Portraits of the acts and their releases. | 8 |
 | 🎛️ [Hans Müller](hans-mueller/README.md) | The neighbour from Room 21 keeps the Nerd Box (see [The AI Buzzword Audit](https://github.com/rdo2hellowelt/ai-buzzword-audit)) and once a year writes an operation. | 0 |
 
