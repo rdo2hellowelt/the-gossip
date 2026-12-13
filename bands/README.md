@@ -7,6 +7,7 @@
 
 | Article | |
 | :-- | :-- |
+| **[Africa · Toto](emmy-africa-toto.md)** | Emmy's 6:45 · The Record Is Round — 1982 · Columbia · US #1 |
 | **[🧱 Doppelhaushälfte (DDH): „Dünne Wände“ — 90s Boom-Bap & Vorstadt-Groove](doppelhaushaelfte-duenne-waende.md)** | Zwei Zähler im Keller, zwei Klingeln am Tor: 92 BPM Boom-Bap, MPC60 Grooves und gechoppte Soul-Bläser direkt aus der Doppelhaushälfte. |
 | **[🌊 Hans Müller: „Just Another Call (Remastered)“ — Diver Nr. 7 aus der Bademeister-Kanzel](hans-mueller-just-another-call.md)** | Aus der verglasten Kanzel des Freibads am See entstehen Tracks über das Ende des Sommers, das Geräusch eintauchender Körper und die Stille nach Badeschluss. |
 | **[☕ Peter Wolf: „Der Kaffeesatz von gestern“ — Akustik-Liedermacher & Red Room Aquarell](peter-wolf-der-kaffeesatz-von-gestern.md)** | Eine 1974er Martin D-28 Westerngitarre, ein altes Neumann U87 Mikrofon und der Geruch von kaltem Filterkaffee am Küchentisch. |
