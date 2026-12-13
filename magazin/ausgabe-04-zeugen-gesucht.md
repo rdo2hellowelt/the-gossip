@@ -1,6 +1,6 @@
 ---
 title: "Die Mops-Chroniken: Zeugen gesucht"
-date: "2026-11-02"
+date: "2026-10-19"
 rubrik: "magazin"
 medium: ""
 lead: "From a park bench at the quarry lake to a dent in Herr Meier's hedge: a reconstruction from witness statements, none of which were made."

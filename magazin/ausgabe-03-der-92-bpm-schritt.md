@@ -1,6 +1,6 @@
 ---
 title: "Die Mops-Chroniken: Der 92-BPM-Schritt durch die Vorstadt"
-date: "2026-10-09"
+date: "2026-10-11"
 rubrik: "magazin"
 medium: ""
 lead: "6:45 am, a beige pug walks the pavement at exactly 92 BPM. By the afternoon the whole street has been beamed into soul."

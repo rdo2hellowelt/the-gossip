@@ -1,6 +1,6 @@
 ---
 title: "Acht Stimmen gegen das Formatradio"
-date: "2026-10-03"
+date: "2026-10-09"
 rubrik: "magazin"
 medium: ""
 lead: "A 150-kilo home organ on a mountain terrace, seven voices in pink bathrobes and one man at the tape machine: the cover story of the label."

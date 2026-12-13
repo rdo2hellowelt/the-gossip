@@ -1,6 +1,6 @@
 ---
 title: "Die Kasseler Agenda 1992 & die Blutlinie von Sir Henry"
-date: "2026-10-19"
+date: "2026-11-02"
 rubrik: "magazin"
 medium: ""
 lead: "July 1992, a full moon, a Roland TR-909 and a Ford Transit: how Bruno, Sir Henry's great-great-great-grandfather, made a copper giant dance at 135 BPM."

@@ -1,6 +1,6 @@
 ---
 title: "Die Spätlese"
-date: "2026-10-11"
+date: "2026-10-03"
 rubrik: "magazin"
 medium: ""
 lead: "Sunday night, the tape is running: four acts of the label swap songs and play them as if they had always been their own."
