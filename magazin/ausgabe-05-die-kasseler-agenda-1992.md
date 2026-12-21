@@ -6,6 +6,7 @@ medium: ""
 lead: "July 1992, a full moon, a Roland TR-909 and a Ford Transit: how Bruno, Sir Henry's great-great-great-grandfather, made a copper giant dance at 135 BPM."
 author: "emmy"
 zimmer: "basement"
+bild: "bilder/2026-11-06-warnamt-bunkertor.jpg"
 datum_text: "October 2026 · Oktober 2026"
 unterzeile: "Juli 1992, Vollmondnacht. Teutoburger Wald, Hermannsdenkmal & Kassel Nordstadt."
 ---

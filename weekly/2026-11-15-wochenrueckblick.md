@@ -8,7 +8,7 @@ lead: "Week 46 in fourteen frames."
 author: "emmy"
 reihe: "The Weekly Gossip"
 bogen: ""
-bild: ""
+bild: "bilder/2026-11-10-laternen-basteln.jpg"
 ---
 
 # Week 46 in fourteen frames

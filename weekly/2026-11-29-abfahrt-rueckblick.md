@@ -1,14 +1,15 @@
 ---
-title: "A timetable. A mixtape"
+title: "Week 48: a timetable, a mixtape"
 date: "2026-11-29"
 zeit: "16:20"
-rubrik: "chronicles"
+rubrik: "weekly"
 medium: ""
 lead: "A timetable. A mixtape."
 author: "emmy"
-reihe: "Sir Henry's Chronicles"
+reihe: "The Weekly Gossip"
 bogen: ""
 bild: "bilder/2026-11-29-abfahrt-rueckblick.jpg"
+poster: "bilder/2026-11-29-ankunft-karlsruhe.jpg"
 ---
 
 # A timetable. A mixtape
