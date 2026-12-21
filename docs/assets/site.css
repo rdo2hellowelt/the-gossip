@@ -68,7 +68,7 @@ footer .leitfuss{font:italic 14px/1.5 var(--serif);color:#aab0ba}
 .titel.weekly .kopf{font-size:20px;color:var(--ink)}.titel.weekly h3{margin-top:auto}.titel.weekly h3{font-size:18px}.titel.weekly time{color:var(--soft)}
 /* Film-Portal (Betreiber 21.12.2026): einheitliche Poster 2:3 in einer Leiste, Bild + Titel, Text fährt beim Überfahren hoch */
 .rail-wrap{position:relative;margin:0 -8px}
-.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:8px 8px 18px;scrollbar-width:none;overscroll-behavior-x:contain}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:8px;scroll-behavior:smooth;padding:8px 8px 18px;scrollbar-width:none;overscroll-behavior-x:contain}
 .rail::-webkit-scrollbar{display:none}
 .poster{position:relative;flex:0 0 clamp(168px,19vw,232px);aspect-ratio:2/3;scroll-snap-align:start;border-radius:6px;overflow:hidden;text-decoration:none;color:var(--cream);background:#1d2633;box-shadow:0 1px 0 rgba(255,255,255,.04),0 10px 24px -14px rgba(0,0,0,.7);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
 .poster .bild{position:absolute;inset:0;background:#1d2633 center 35%/cover no-repeat;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
