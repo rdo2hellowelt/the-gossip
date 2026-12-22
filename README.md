@@ -28,10 +28,10 @@
 </div>
 
 > ## 🗞️ Latest · Neueste Ausgabe
-> ### [Africa · Toto](bands/emmy-africa-toto.md)
-> Emmy's 6:45 · The Record Is Round — 1982 · Columbia · US #1
+> ### [Behind the scenes at the studio: a silver tuning fork …](chronicles/2026-12-21-chronicles-53.md)
+> Behind the scenes at the studio: a silver tuning fork vibrates beside Sir Henry, The 7 Harmonies warm up in a semicircle, and Hans Müller raises three fingers at the console.
 >
-> *Bands*
+> *Sir Henry's Chronicles*
 
 ---
 
@@ -39,10 +39,10 @@
 
 | Section | What | Articles |
 | :-- | :-- | --: |
-| 📰 [Gossip Magazin](magazin/README.md) | The issues: long reports from the suburb, the record archive, the street. On the website at the Kiosk. | 6 |
-| 📻 [The Sunday Gossip](radio/README.md) | Live from the living room, Sundays at 10:15 pm: Emmy and her guests, one episode per file. | 7 |
-| 🐾 [Sir Henry's Chronicles](chronicles/README.md) | The running story, one episode after the other. Until 30 November they ran as the Pug Chronicles. Every episode with video: https://rdo2hellowelt.github.io/sir-henrys-chronicles/ | 46 |
-| 🗞️ [The Weekly Gossip](weekly/README.md) | Sunday afternoon, live from the suburbs: the week in review. | 3 |
+| 📰 [Gossip Magazin](magazin/README.md) | The issues: long reports from the suburb, the record archive, the street. On the website at the Kiosk. | 7 |
+| 📻 [The Sunday Gossip](radio/README.md) | Live from the living room, Sundays at 10:15 pm: Emmy and her guests, one episode per file. | 9 |
+| 🐾 [Sir Henry's Chronicles](chronicles/README.md) | The running story, one episode after the other. Until 30 November they ran as the Pug Chronicles. Every episode with video: https://rdo2hellowelt.github.io/sir-henrys-chronicles/ | 53 |
+| 🗞️ [The Weekly Gossip](weekly/README.md) | Sunday afternoon, live from the suburbs: the week in review. | 6 |
 | 🎸 [Bands](bands/README.md) | Portraits of the acts and their releases. | 9 |
 | 🎛️ [Hans Müller](hans-mueller/README.md) | The neighbour from Room 21 keeps the Nerd Box (see [The AI Buzzword Audit](https://github.com/rdo2hellowelt/ai-buzzword-audit)) and once a year writes an operation. | 0 |
 

@@ -7,6 +7,14 @@
 
 | Article | |
 | :-- | :-- |
+| **[Behind the scenes at the studio: a silver tuning fork …](2026-12-21-chronicles-53.md)** | Behind the scenes at the studio: a silver tuning fork vibrates beside Sir Henry, The 7 Harmonies warm up in a semicircle, and Hans Müller raises three fingers at the console. |
+| **[#52](2026-12-20-chronicles-52.md)** | Singen, at the foot of the volcanic Hohentwiel, one stop before Lake Constance. |
+| **[#51](2026-12-19-chronicles-51.md)** | Near Engen, the narrow Brudertal hides the Petersfels caves where Ice Age hunters once camped. |
+| **[#50](2026-12-18-chronicles-50.md)** | Donaueschingen, where the Danube officially begins in a walled stone spring. |
+| **[#49](2026-12-17-chronicles-49.md)** | Villingen, home of SABA radios and living-room wooden cabinets. |
+| **[#48](2026-12-16-chronicles-48.md)** | St. Georgen in the Black Forest, 1907: where the Steidinger brothers started building precision turntables. |
+| **[#47](2026-12-15-chronicles-47.md)** | Climbing toward Triberg: 448 metres in double loops while the pine trees lean sideways outside. |
+| **[#46](2026-12-14-chronicles-46.md)** | Day 14 on the Black Forest line. |
 | **[Hornberg, 1564: they fired every cannon at a dust cloud and …](2026-12-12-chronicles-45.md)** | Hornberg, 1564: they fired every cannon at a dust cloud and had nothing left when the duke arrived. |
 | **[Haslach: half-timbered houses so close to the track you could …](2026-12-11-chronicles-44.md)** | Haslach: half-timbered houses so close to the track you could hand out flyers from the upper deck. |
 | **[In 1873 Robert Gerwig looked at a wall of granite and built a …](2026-12-10-chronicles-43.md)** | In 1873 Robert Gerwig looked at a wall of granite and built a railway anyway. |
@@ -19,7 +27,6 @@
 | **[Two girls got on with keys on shoelaces around their necks](2026-12-02-chronicles-36.md)** | Two girls got on with keys on shoelaces around their necks. |
 | **[Day one on the train: before we even leave the platform](2026-12-01-chronicles-35.md)** | Day one on the train: before we even leave the platform, we drive out the track ghosts. |
 | **[First night on the train](2026-11-30-platz-43.md)** | First night on the train. |
-| **[A timetable. A mixtape](2026-11-29-abfahrt-rueckblick.md)** | A timetable. A mixtape. |
 | **[Sunday, sunrise, first frost](2026-11-29-ankunft-karlsruhe.md)** | Sunday, sunrise, first frost. |
 | **[Karlsruhe harbour, 11:15 pm](2026-11-27-hafen-karlsruhe.md)** | Karlsruhe harbour, 11:15 pm. |
 | **[Henry signed on](2026-11-26-an-deck.md)** | Henry signed on. |

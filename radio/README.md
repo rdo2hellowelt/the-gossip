@@ -7,6 +7,8 @@
 
 | Article | |
 | :-- | :-- |
+| **[Fourth Advent, Sunday night, live from the living room](sunday-gossip-14.md)** | Fourth Advent, Sunday night, live from the living room. |
+| **[Third Advent, Sunday night in the living room](sunday-gossip-13.md)** | Third Advent, Sunday night in the living room. |
 | **[St Nicholas night on the train](sunday-gossip-12.md)** | St Nicholas night on the train. |
 | **[Sunday, 10:15 pm, platform one](sunday-gossip-11.md)** | Sunday, 10:15 pm, platform one. |
 | **[The Passenger List](im-wohnzimmer-10.md)** | 10:15 pm. Emmy has a passenger list for a train that doesn't exist yet. |
