@@ -59,6 +59,7 @@
 | [Advent](https://rdo2hellowelt.github.io/on-the-soundtrack/advent.html) | Sonderzug: 24 doors, one every morning · 24 Türchen, jeden Morgen eins |
 | [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/) | The true story behind the song, Emmy's 6:45 · Die wahre Geschichte hinter dem Lied |
 | [Room 21](https://rdo2hellowelt.github.io/ai-buzzword-audit/) | Hans Müller's school room · Das Schulzimmer von Hans Müller |
+| [Ruby Tuesday](https://rdo2hellowelt.github.io/ruby-tuesday/) | New songs on stage, Tuesdays at 20:00 · Neue Lieder auf der Bühne, dienstags 20:00 |
 | [Search](https://rdo2hellowelt.github.io/the-gossip/search.html) | Find a song, a name, a word · Ein Lied, einen Namen, ein Wort finden |
 
 ## 📡 Series · Reihen
@@ -66,6 +67,7 @@
 - [On the Soundtrack](https://rdo2hellowelt.github.io/on-the-soundtrack/) · the true story behind the song, Emmy's 6:45 · *die wahre Geschichte hinter dem Lied*
 - [Sir Henry's Chronicles](https://rdo2hellowelt.github.io/sir-henrys-chronicles/) · the running story, Monday to Saturday at 16:20 · *die laufende Geschichte, Montag bis Samstag um 16:20*
 - [The AI Buzzword Audit](https://github.com/rdo2hellowelt/ai-buzzword-audit) · one buzzword a day, one audit a month, from Room 21 · *aus Zimmer 21*
+- [Ruby Tuesday](https://rdo2hellowelt.github.io/ruby-tuesday/) · new songs on stage, Tuesdays at 20:00, with a pug on the jury · *neue Lieder auf der Bühne, dienstags um 20:00*
 
 Listen: [The Gossip of K'Town on Spotify](https://open.spotify.com/artist/6e9DDJFlRR4nzI939aq4Dg) · [TikTok](https://www.tiktok.com/@thegossipofktown)
 
